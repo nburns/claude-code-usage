@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+*.o
+*.d
+.swiftpm/
+xcuserdata/
+*.xcworkspace
+DerivedData/
